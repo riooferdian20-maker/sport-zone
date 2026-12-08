@@ -57,7 +57,7 @@ footer span {
     color: #ff6b35;
 }
 
-/* HERO */
+
 .hero {
     display: flex;
     align-items: center;
@@ -151,7 +151,7 @@ footer span {
     margin-bottom: 15px;
 }
 
-/* SPORTS */
+
 .sports {
     padding: 90px 7%;
     background-color: #f5f5f5;
@@ -209,7 +209,7 @@ footer span {
     line-height: 1.6;
 }
 
-/* ATHLETES */
+
 .athletes {
     padding: 90px 7%;
     background-color: #171717;
@@ -265,7 +265,7 @@ footer span {
     font-size: 13px;
 }
 
-/* ACHIEVEMENT */
+
 .achievement {
     padding: 90px 7%;
     background-color: #eeeeee;
@@ -293,7 +293,7 @@ footer span {
     line-height: 1.7;
 }
 
-/* FOOTER */
+
 footer {
     background-color: #171717;
     color: white;
@@ -334,7 +334,7 @@ footer {
     color: #bbbbbb;
 }
 
-/* RESPONSIVE */
+
 @media screen and (max-width: 768px) {
 
     .navbar {
